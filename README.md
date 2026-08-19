@@ -159,8 +159,8 @@ npm run client
 
 | Role | Email | Password | Access |
 | :--- | :--- | :--- | :--- |
-| **Administrator** | `admin@shopsphere.dev` | `Admin@12345` | Admin Dashboard, Product CRUD, Categories, Orders |
-| **Customer** | `customer@shopsphere.dev` (or self-registered) | `Customer@123` | Full Storefront, Cart, Checkout, Order History |
+| **Administrator** | Admin Dashboard, Product CRUD, Categories, Orders |
+| **Customer** | Full Storefront, Cart, Checkout, Order History |
 
 > **Note on Demo Credentials**: `admin@shopsphere.dev` / `Admin@12345` is a public demo/seed credential provided exclusively for technical assessment and local evaluation; in production, rotate this credential immediately and manage admin privileges via environment-configured bootstrap scripts.
 
